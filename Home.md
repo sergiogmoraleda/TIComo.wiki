@@ -14,3 +14,4 @@ En esta wiki podrás encontrar documentación sobre TIComo que se trata de un si
 
 ## [1. Actas](https://github.com/sergiogmoraleda/TIComo/tree/main/demo/Documentacion/Actas)
 
+En este apartado podemos encontrar todas las actas realizadas a lo largo de nuestro proyecto TIComo. Podemos observar todas las decisiones tomadas y tener así documentación desde el principio para posibles cambios.
