@@ -1,1 +1,0 @@
-![](https://pruebasaluuclm-my.sharepoint.com/:i:/r/personal/mvictoria_alcazar_alu_uclm_es/Documents/CUARTO/GESTION/logo.png?csf=1&web=1&e=LofI2Z)
